@@ -1,0 +1,258 @@
+{
+  "shippingDays": {
+    "traducao": "dias de envio",
+    "explicacao": "Quantidade estimada de dias para entregar o produto."
+  },
+  "calculateShippingDays": {
+    "traducao": "calcular dias de envio",
+    "explicacao": "Função que retorna o número de dias para enviar um pedido."
+  },
+  "order": {
+    "traducao": "pedido",
+    "explicacao": "Registro de compra feito pelo cliente."
+  },
+  "processOrder": {
+    "traducao": "processar pedido",
+    "explicacao": "Função que realiza todas as etapas necessárias para processar um pedido."
+  },
+  "customer": {
+    "traducao": "cliente",
+    "explicacao": "Pessoa ou entidade que realiza um pedido."
+  },
+  "getCustomerInfo": {
+    "traducao": "obter informações do cliente",
+    "explicacao": "Função que retorna os dados do cliente."
+  },
+  "checkout": {
+    "traducao": "finalizar compra",
+    "explicacao": "Etapa onde o cliente confirma e paga o pedido."
+  },
+  "paymentMethod": {
+    "traducao": "método de pagamento",
+    "explicacao": "Forma de pagamento escolhida pelo cliente."
+  },
+  "updateInventory": {
+    "traducao": "atualizar estoque",
+    "explicacao": "Função que altera a quantidade de produtos disponíveis após uma venda."
+  },
+  "cart": {
+    "traducao": "carrinho",
+    "explicacao": "Objeto que armazena os produtos selecionados pelo cliente antes de finalizar a compra."
+  },
+  "addToCart": {
+    "traducao": "adicionar ao carrinho",
+    "explicacao": "Função que insere um item no carrinho de compras."
+  },
+  "removeFromCart": {
+    "traducao": "remover do carrinho",
+    "explicacao": "Função que remove um item do carrinho de compras."
+  },
+  "totalPrice": {
+    "traducao": "preço total",
+    "explicacao": "Valor total do carrinho ou do pedido."
+  },
+  "validatePayment": {
+    "traducao": "validar pagamento",
+    "explicacao": "Função que verifica se o pagamento foi realizado com sucesso."
+  },
+  "sendInvoice": {
+    "traducao": "enviar nota fiscal",
+    "explicacao": "Função que envia a nota fiscal ao cliente após a compra."
+  },
+  "loginUser": {
+    "traducao": "entrar usuário",
+    "explicacao": "Função que autentica o usuário no sistema."
+  },
+  "logoutUser": {
+    "traducao": "sair usuário",
+    "explicacao": "Função que encerra a sessão do usuário."
+  },
+  "registerUser": {
+    "traducao": "registrar usuário",
+    "explicacao": "Função que cria um novo usuário no sistema."
+  },
+  "isAdmin": {
+    "traducao": "é administrador",
+    "explicacao": "Indica se o usuário possui privilégios de administrador."
+  },
+  "fetchData": {
+    "traducao": "buscar dados",
+    "explicacao": "Função genérica para buscar informações do servidor ou API."
+  },
+  "response": {
+    "traducao": "resposta",
+    "explicacao": "Dados retornados por uma requisição ao servidor."
+  },
+  "request": {
+    "traducao": "requisição",
+    "explicacao": "Pedido enviado do cliente para o servidor."
+  },
+  "handler": {
+    "traducao": "manipulador",
+    "explicacao": "Função responsável por lidar com eventos ou requisições."
+  },
+  "repository": {
+    "traducao": "repositório",
+    "explicacao": "Classe ou camada responsável por acessar dados persistidos."
+  },
+  "init": {
+    "traducao": "inicializar",
+    "explicacao": "Função ou método que realiza a inicialização de um objeto, serviço ou módulo."
+  },
+  "updateUser": {
+    "traducao": "atualizar usuário",
+    "explicacao": "Função que altera informações do usuário existente."
+  },
+  "deleteUser": {
+    "traducao": "deletar usuário",
+    "explicacao": "Função que remove um usuário do sistema."
+  },
+  "sendEmail": {
+    "traducao": "enviar e-mail",
+    "explicacao": "Função que envia uma mensagem de e-mail."
+  },
+  "receiveEmail": {
+    "traducao": "receber e-mail",
+    "explicacao": "Função que processa e recebe mensagens de e-mail."
+  },
+  "createSession": {
+    "traducao": "criar sessão",
+    "explicacao": "Função que inicia uma sessão para o usuário."
+  },
+  "destroySession": {
+    "traducao": "encerrar sessão",
+    "explicacao": "Função que encerra a sessão do usuário."
+  },
+  "encryptPassword": {
+    "traducao": "criptografar senha",
+    "explicacao": "Função que transforma a senha em formato seguro antes de armazenar."
+  },
+  "verifyPassword": {
+    "traducao": "verificar senha",
+    "explicacao": "Função que compara a senha fornecida com a armazenada."
+  },
+  "loadPage": {
+    "traducao": "carregar página",
+    "explicacao": "Função que exibe ou inicializa uma página da aplicação."
+  },
+  "renderComponent": {
+    "traducao": "renderizar componente",
+    "explicacao": "Função que desenha um componente na interface do usuário."
+  },
+  "validateForm": {
+    "traducao": "validar formulário",
+    "explicacao": "Função que verifica se os campos de um formulário estão corretos."
+  },
+  "submitForm": {
+    "traducao": "enviar formulário",
+    "explicacao": "Função que envia os dados do formulário para processamento."
+  },
+  "getUserById": {
+    "traducao": "obter usuário pelo ID",
+    "explicacao": "Função que retorna os dados de um usuário específico pelo identificador."
+  },
+  "setUserRole": {
+    "traducao": "definir papel do usuário",
+    "explicacao": "Função que atribui privilégios ou permissões a um usuário."
+  },
+  "listOrders": {
+    "traducao": "listar pedidos",
+    "explicacao": "Função que retorna todos os pedidos cadastrados."
+  },
+  "cancelOrder": {
+    "traducao": "cancelar pedido",
+    "explicacao": "Função que cancela um pedido feito pelo cliente."
+  },
+  "updateProfile": {
+    "traducao": "atualizar perfil",
+    "explicacao": "Função que modifica informações do perfil do usuário."
+  },
+  "getProfile": {
+    "traducao": "obter perfil",
+    "explicacao": "Função que retorna os dados do perfil do usuário."
+  },
+  "logError": {
+    "traducao": "registrar erro",
+    "explicacao": "Função que grava detalhes de erros no sistema para análise."
+  },
+  "handleError": {
+    "traducao": "tratar erro",
+    "explicacao": "Função que processa e gerencia erros ocorridos na aplicação."
+  },
+  "connectDatabase": {
+    "traducao": "conectar banco de dados",
+    "explicacao": "Função que estabelece conexão com o banco de dados."
+  },
+  "disconnectDatabase": {
+    "traducao": "desconectar banco de dados",
+    "explicacao": "Função que encerra a conexão com o banco de dados."
+  },
+  "queryDatabase": {
+    "traducao": "consultar banco de dados",
+    "explicacao": "Função que realiza consultas e retorna dados do banco."
+  },
+  "saveToDatabase": {
+    "traducao": "salvar no banco de dados",
+    "explicacao": "Função que persiste dados no banco."
+  },
+  "deleteFromDatabase": {
+    "traducao": "deletar do banco de dados",
+    "explicacao": "Função que remove dados do banco."
+  },
+  "startServer": {
+    "traducao": "iniciar servidor",
+    "explicacao": "Função que liga o servidor da aplicação."
+  },
+  "stopServer": {
+    "traducao": "parar servidor",
+    "explicacao": "Função que desliga o servidor da aplicação."
+  },
+  "listenPort": {
+    "traducao": "escutar porta",
+    "explicacao": "Função que faz o servidor escutar requisições em uma porta específica."
+  },
+  "connectApi": {
+    "traducao": "conectar API",
+    "explicacao": "Função que estabelece conexão com uma API externa."
+  },
+  "fetchApiData": {
+    "traducao": "buscar dados da API",
+    "explicacao": "Função que obtém informações de uma API externa."
+  },
+  "postApiData": {
+    "traducao": "enviar dados para API",
+    "explicacao": "Função que envia informações para uma API externa."
+  },
+  "updateSettings": {
+    "traducao": "atualizar configurações",
+    "explicacao": "Função que altera configurações da aplicação."
+  },
+  "getSettings": {
+    "traducao": "obter configurações",
+    "explicacao": "Função que retorna as configurações da aplicação."
+  },
+  "enableFeature": {
+    "traducao": "habilitar recurso",
+    "explicacao": "Função que ativa uma funcionalidade específica."
+  },
+  "disableFeature": {
+    "traducao": "desabilitar recurso",
+    "explicacao": "Função que desativa uma funcionalidade específica."
+  },
+  "uploadFile": {
+    "traducao": "enviar arquivo",
+    "explicacao": "Função que envia um arquivo para o servidor."
+  },
+  "downloadFile": {
+    "traducao": "baixar arquivo",
+    "explicacao": "Função que baixa um arquivo do servidor."
+  },
+  "parseJson": {
+    "traducao": "analisar JSON",
+    "explicacao": "Função que converte uma string JSON em objeto."
+  },
+  "stringifyJson": {
+    "traducao": "converter para JSON",
+    "explicacao": "Função que converte um objeto em string JSON."
+  }
+}
