@@ -1,258 +1,243 @@
 {
-  "shippingDays": {
-    "traducao": "dias de envio",
-    "explicacao": "Quantidade estimada de dias para entregar o produto."
-  },
-  "calculateShippingDays": {
-    "traducao": "calcular dias de envio",
-    "explicacao": "Função que retorna o número de dias para enviar um pedido."
-  },
-  "order": {
-    "traducao": "pedido",
-    "explicacao": "Registro de compra feito pelo cliente."
-  },
-  "processOrder": {
-    "traducao": "processar pedido",
-    "explicacao": "Função que realiza todas as etapas necessárias para processar um pedido."
-  },
-  "customer": {
-    "traducao": "cliente",
-    "explicacao": "Pessoa ou entidade que realiza um pedido."
-  },
-  "getCustomerInfo": {
-    "traducao": "obter informações do cliente",
-    "explicacao": "Função que retorna os dados do cliente."
-  },
-  "checkout": {
-    "traducao": "finalizar compra",
-    "explicacao": "Etapa onde o cliente confirma e paga o pedido."
-  },
-  "paymentMethod": {
-    "traducao": "método de pagamento",
-    "explicacao": "Forma de pagamento escolhida pelo cliente."
-  },
-  "updateInventory": {
-    "traducao": "atualizar estoque",
-    "explicacao": "Função que altera a quantidade de produtos disponíveis após uma venda."
-  },
-  "cart": {
-    "traducao": "carrinho",
-    "explicacao": "Objeto que armazena os produtos selecionados pelo cliente antes de finalizar a compra."
-  },
-  "addToCart": {
-    "traducao": "adicionar ao carrinho",
-    "explicacao": "Função que insere um item no carrinho de compras."
-  },
-  "removeFromCart": {
-    "traducao": "remover do carrinho",
-    "explicacao": "Função que remove um item do carrinho de compras."
-  },
-  "totalPrice": {
-    "traducao": "preço total",
-    "explicacao": "Valor total do carrinho ou do pedido."
-  },
-  "validatePayment": {
-    "traducao": "validar pagamento",
-    "explicacao": "Função que verifica se o pagamento foi realizado com sucesso."
-  },
-  "sendInvoice": {
-    "traducao": "enviar nota fiscal",
-    "explicacao": "Função que envia a nota fiscal ao cliente após a compra."
-  },
-  "loginUser": {
-    "traducao": "entrar usuário",
-    "explicacao": "Função que autentica o usuário no sistema."
-  },
-  "logoutUser": {
-    "traducao": "sair usuário",
-    "explicacao": "Função que encerra a sessão do usuário."
-  },
-  "registerUser": {
-    "traducao": "registrar usuário",
-    "explicacao": "Função que cria um novo usuário no sistema."
-  },
-  "isAdmin": {
-    "traducao": "é administrador",
-    "explicacao": "Indica se o usuário possui privilégios de administrador."
-  },
-  "fetchData": {
-    "traducao": "buscar dados",
-    "explicacao": "Função genérica para buscar informações do servidor ou API."
-  },
-  "response": {
-    "traducao": "resposta",
-    "explicacao": "Dados retornados por uma requisição ao servidor."
-  },
-  "request": {
-    "traducao": "requisição",
-    "explicacao": "Pedido enviado do cliente para o servidor."
-  },
-  "handler": {
-    "traducao": "manipulador",
-    "explicacao": "Função responsável por lidar com eventos ou requisições."
-  },
-  "repository": {
-    "traducao": "repositório",
-    "explicacao": "Classe ou camada responsável por acessar dados persistidos."
-  },
-  "init": {
-    "traducao": "inicializar",
-    "explicacao": "Função ou método que realiza a inicialização de um objeto, serviço ou módulo."
-  },
-  "updateUser": {
-    "traducao": "atualizar usuário",
-    "explicacao": "Função que altera informações do usuário existente."
-  },
-  "deleteUser": {
-    "traducao": "deletar usuário",
-    "explicacao": "Função que remove um usuário do sistema."
-  },
-  "sendEmail": {
-    "traducao": "enviar e-mail",
-    "explicacao": "Função que envia uma mensagem de e-mail."
-  },
-  "receiveEmail": {
-    "traducao": "receber e-mail",
-    "explicacao": "Função que processa e recebe mensagens de e-mail."
-  },
-  "createSession": {
-    "traducao": "criar sessão",
-    "explicacao": "Função que inicia uma sessão para o usuário."
-  },
-  "destroySession": {
-    "traducao": "encerrar sessão",
-    "explicacao": "Função que encerra a sessão do usuário."
-  },
-  "encryptPassword": {
-    "traducao": "criptografar senha",
-    "explicacao": "Função que transforma a senha em formato seguro antes de armazenar."
-  },
-  "verifyPassword": {
-    "traducao": "verificar senha",
-    "explicacao": "Função que compara a senha fornecida com a armazenada."
-  },
-  "loadPage": {
-    "traducao": "carregar página",
-    "explicacao": "Função que exibe ou inicializa uma página da aplicação."
-  },
-  "renderComponent": {
-    "traducao": "renderizar componente",
-    "explicacao": "Função que desenha um componente na interface do usuário."
-  },
-  "validateForm": {
-    "traducao": "validar formulário",
-    "explicacao": "Função que verifica se os campos de um formulário estão corretos."
-  },
-  "submitForm": {
-    "traducao": "enviar formulário",
-    "explicacao": "Função que envia os dados do formulário para processamento."
-  },
-  "getUserById": {
-    "traducao": "obter usuário pelo ID",
-    "explicacao": "Função que retorna os dados de um usuário específico pelo identificador."
-  },
-  "setUserRole": {
-    "traducao": "definir papel do usuário",
-    "explicacao": "Função que atribui privilégios ou permissões a um usuário."
-  },
-  "listOrders": {
-    "traducao": "listar pedidos",
-    "explicacao": "Função que retorna todos os pedidos cadastrados."
-  },
-  "cancelOrder": {
-    "traducao": "cancelar pedido",
-    "explicacao": "Função que cancela um pedido feito pelo cliente."
-  },
-  "updateProfile": {
-    "traducao": "atualizar perfil",
-    "explicacao": "Função que modifica informações do perfil do usuário."
-  },
-  "getProfile": {
-    "traducao": "obter perfil",
-    "explicacao": "Função que retorna os dados do perfil do usuário."
-  },
-  "logError": {
-    "traducao": "registrar erro",
-    "explicacao": "Função que grava detalhes de erros no sistema para análise."
-  },
-  "handleError": {
-    "traducao": "tratar erro",
-    "explicacao": "Função que processa e gerencia erros ocorridos na aplicação."
-  },
-  "connectDatabase": {
-    "traducao": "conectar banco de dados",
-    "explicacao": "Função que estabelece conexão com o banco de dados."
-  },
-  "disconnectDatabase": {
-    "traducao": "desconectar banco de dados",
-    "explicacao": "Função que encerra a conexão com o banco de dados."
-  },
-  "queryDatabase": {
-    "traducao": "consultar banco de dados",
-    "explicacao": "Função que realiza consultas e retorna dados do banco."
-  },
-  "saveToDatabase": {
-    "traducao": "salvar no banco de dados",
-    "explicacao": "Função que persiste dados no banco."
-  },
-  "deleteFromDatabase": {
-    "traducao": "deletar do banco de dados",
-    "explicacao": "Função que remove dados do banco."
-  },
-  "startServer": {
-    "traducao": "iniciar servidor",
-    "explicacao": "Função que liga o servidor da aplicação."
-  },
-  "stopServer": {
-    "traducao": "parar servidor",
-    "explicacao": "Função que desliga o servidor da aplicação."
-  },
-  "listenPort": {
-    "traducao": "escutar porta",
-    "explicacao": "Função que faz o servidor escutar requisições em uma porta específica."
-  },
-  "connectApi": {
-    "traducao": "conectar API",
-    "explicacao": "Função que estabelece conexão com uma API externa."
-  },
-  "fetchApiData": {
-    "traducao": "buscar dados da API",
-    "explicacao": "Função que obtém informações de uma API externa."
-  },
-  "postApiData": {
-    "traducao": "enviar dados para API",
-    "explicacao": "Função que envia informações para uma API externa."
-  },
-  "updateSettings": {
-    "traducao": "atualizar configurações",
-    "explicacao": "Função que altera configurações da aplicação."
-  },
-  "getSettings": {
-    "traducao": "obter configurações",
-    "explicacao": "Função que retorna as configurações da aplicação."
-  },
-  "enableFeature": {
-    "traducao": "habilitar recurso",
-    "explicacao": "Função que ativa uma funcionalidade específica."
-  },
-  "disableFeature": {
-    "traducao": "desabilitar recurso",
-    "explicacao": "Função que desativa uma funcionalidade específica."
-  },
-  "uploadFile": {
-    "traducao": "enviar arquivo",
-    "explicacao": "Função que envia um arquivo para o servidor."
-  },
-  "downloadFile": {
-    "traducao": "baixar arquivo",
-    "explicacao": "Função que baixa um arquivo do servidor."
-  },
-  "parseJson": {
-    "traducao": "analisar JSON",
-    "explicacao": "Função que converte uma string JSON em objeto."
-  },
-  "stringifyJson": {
-    "traducao": "converter para JSON",
-    "explicacao": "Função que converte um objeto em string JSON."
-  }
+  "shippingDays": { "traducao": "dias de envio" },
+  "calculateShippingDays": { "traducao": "calcular dias de envio" },
+  "order": { "traducao": "pedido" },
+  "processOrder": { "traducao": "processar pedido" },
+  "customer": { "traducao": "cliente" },
+  "getCustomerInfo": { "traducao": "obter informações do cliente" },
+  "checkout": { "traducao": "finalizar compra" },
+  "paymentMethod": { "traducao": "método de pagamento" },
+  "updateInventory": { "traducao": "atualizar estoque" },
+  "cart": { "traducao": "carrinho" },
+  "addToCart": { "traducao": "adicionar ao carrinho" },
+  "removeFromCart": { "traducao": "remover do carrinho" },
+  "totalPrice": { "traducao": "preço total" },
+  "validatePayment": { "traducao": "validar pagamento" },
+  "sendInvoice": { "traducao": "enviar nota fiscal" },
+  "loginUser": { "traducao": "entrar usuário" },
+  "logoutUser": { "traducao": "sair usuário" },
+  "registerUser": { "traducao": "registrar usuário" },
+  "isAdmin": { "traducao": "é administrador" },
+  "fetchData": { "traducao": "buscar dados" },
+  "response": { "traducao": "resposta" },
+  "request": { "traducao": "requisição" },
+  "handler": { "traducao": "manipulador" },
+  "repository": { "traducao": "repositório" },
+  "init": { "traducao": "inicializar" },
+  "updateUser": { "traducao": "atualizar usuário" },
+  "deleteUser": { "traducao": "deletar usuário" },
+  "sendEmail": { "traducao": "enviar e-mail" },
+  "receiveEmail": { "traducao": "receber e-mail" },
+  "createSession": { "traducao": "criar sessão" },
+  "destroySession": { "traducao": "encerrar sessão" },
+  "encryptPassword": { "traducao": "criptografar senha" },
+  "verifyPassword": { "traducao": "verificar senha" },
+  "loadPage": { "traducao": "carregar página" },
+  "renderComponent": { "traducao": "renderizar componente" },
+  "validateForm": { "traducao": "validar formulário" },
+  "submitForm": { "traducao": "enviar formulário" },
+  "getUserById": { "traducao": "obter usuário pelo ID" },
+  "setUserRole": { "traducao": "definir papel do usuário" },
+  "listOrders": { "traducao": "listar pedidos" },
+  "cancelOrder": { "traducao": "cancelar pedido" },
+  "updateProfile": { "traducao": "atualizar perfil" },
+  "getProfile": { "traducao": "obter perfil" },
+  "logError": { "traducao": "registrar erro" },
+  "handleError": { "traducao": "tratar erro" },
+  "connectDatabase": { "traducao": "conectar banco de dados" },
+  "disconnectDatabase": { "traducao": "desconectar banco de dados" },
+  "queryDatabase": { "traducao": "consultar banco de dados" },
+  "saveToDatabase": { "traducao": "salvar no banco de dados" },
+  "deleteFromDatabase": { "traducao": "deletar do banco de dados" },
+  "startServer": { "traducao": "iniciar servidor" },
+  "stopServer": { "traducao": "parar servidor" },
+  "listenPort": { "traducao": "escutar porta" },
+  "connectApi": { "traducao": "conectar API" },
+  "fetchApiData": { "traducao": "buscar dados da API" },
+  "postApiData": { "traducao": "enviar dados para API" },
+  "updateSettings": { "traducao": "atualizar configurações" },
+  "getSettings": { "traducao": "obter configurações" },
+  "enableFeature": { "traducao": "habilitar recurso" },
+  "disableFeature": { "traducao": "desabilitar recurso" },
+  "uploadFile": { "traducao": "enviar arquivo" },
+  "downloadFile": { "traducao": "baixar arquivo" },
+  "parseJson": { "traducao": "analisar JSON" },
+  "stringifyJson": { "traducao": "converter para JSON" },
+  "clearCart": { "traducao": "limpar carrinho" },
+  "clearShipping": { "traducao": "limpar envio" },
+  "applyDiscount": { "traducao": "aplicar desconto" },
+  "calculateTotal": { "traducao": "calcular total" },
+  "updateQuantity": { "traducao": "atualizar quantidade" },
+  "selectAddress": { "traducao": "selecionar endereço" },
+  "confirmOrder": { "traducao": "confirmar pedido" },
+  "trackOrder": { "traducao": "rastrear pedido" },
+  "cancelSubscription": { "traducao": "cancelar assinatura" },
+  "renewSubscription": { "traducao": "renovar assinatura" },
+  "generateReport": { "traducao": "gerar relatório" },
+  "openModal": { "traducao": "abrir modal" },
+  "closeModal": { "traducao": "fechar modal" },
+  "showTooltip": { "traducao": "mostrar tooltip" },
+  "hideTooltip": { "traducao": "esconder tooltip" },
+  "toggleMenu": { "traducao": "alternar menu" },
+  "openSidebar": { "traducao": "abrir barra lateral" },
+  "closeSidebar": { "traducao": "fechar barra lateral" },
+  "scrollToTop": { "traducao": "rolar para o topo" },
+  "scrollToBottom": { "traducao": "rolar para o final" },
+  "copyText": { "traducao": "copiar texto" },
+  "pasteText": { "traducao": "colar texto" },
+  "deleteItem": { "traducao": "deletar item" },
+  "editItem": { "traducao": "editar item" },
+  "saveChanges": { "traducao": "salvar alterações" },
+  "cancelChanges": { "traducao": "cancelar alterações" },
+  "searchItem": { "traducao": "buscar item" },
+  "filterList": { "traducao": "filtrar lista" },
+  "sortList": { "traducao": "ordenar lista" },
+  "toggleDarkMode": { "traducao": "alternar modo escuro" },
+  "toggleLightMode": { "traducao": "alternar modo claro" },
+  "enableNotifications": { "traducao": "habilitar notificações" },
+  "disableNotifications": { "traducao": "desabilitar notificações" },
+  "acceptTerms": { "traducao": "aceitar termos" },
+  "rejectTerms": { "traducao": "rejeitar termos" },
+  "submitReview": { "traducao": "enviar avaliação" },
+  "editReview": { "traducao": "editar avaliação" },
+  "deleteReview": { "traducao": "deletar avaliação" },
+  "likePost": { "traducao": "curtir post" },
+  "dislikePost": { "traducao": "não curtir post" },
+  "followUser": { "traducao": "seguir usuário" },
+  "unfollowUser": { "traducao": "deixar de seguir usuário" },
+  "blockUser": { "traducao": "bloquear usuário" },
+  "unblockUser": { "traducao": "desbloquear usuário" },
+  "reportUser": { "traducao": "reportar usuário" },
+  "unreportUser": { "traducao": "desfazer report de usuário" },
+  "sendMessage": { "traducao": "enviar mensagem" },
+  "receiveMessage": { "traducao": "receber mensagem" },
+  "markAsRead": { "traducao": "marcar como lido" },
+  "markAsUnread": { "traducao": "marcar como não lido" },
+  "createPost": { "traducao": "criar post" },
+  "deletePost": { "traducao": "deletar post" },
+  "editPost": { "traducao": "editar post" },
+  "sharePost": { "traducao": "compartilhar post" },
+  "likeComment": { "traducao": "curtir comentário" },
+  "dislikeComment": { "traducao": "não curtir comentário" },
+  "approveOrder": { "traducao": "aprovar pedido" },
+  "rejectOrder": { "traducao": "rejeitar pedido" },
+  "refundOrder": { "traducao": "reembolsar pedido" },
+  "shipOrder": { "traducao": "enviar pedido" },
+  "trackShipment": { "traducao": "rastrear envio" },
+  "updateTrackingInfo": { "traducao": "atualizar informações de rastreio" },
+  "applyCoupon": { "traducao": "aplicar cupom" },
+  "removeCoupon": { "traducao": "remover cupom" },
+  "calculateDiscount": { "traducao": "calcular desconto" },
+  "updateCartTotal": { "traducao": "atualizar total do carrinho" },
+  "selectPaymentMethod": { "traducao": "selecionar método de pagamento" },
+  "confirmPayment": { "traducao": "confirmar pagamento" },
+  "cancelPayment": { "traducao": "cancelar pagamento" },
+  "processRefund": { "traducao": "processar reembolso" },
+  "generateInvoice": { "traducao": "gerar nota fiscal" },
+  "sendNotification": { "traducao": "enviar notificação" },
+  "receiveNotification": { "traducao": "receber notificação" },
+  "openDialog": { "traducao": "abrir diálogo" },
+  "closeDialog": { "traducao": "fechar diálogo" },
+  "openDropdown": { "traducao": "abrir dropdown" },
+  "closeDropdown": { "traducao": "fechar dropdown" },
+  "toggleDropdown": { "traducao": "alternar dropdown" },
+  "selectOption": { "traducao": "selecionar opção" },
+  "deselectOption": { "traducao": "deselecionar opção" },
+  "updateProfilePicture": { "traducao": "atualizar foto de perfil" },
+  "changePassword": { "traducao": "alterar senha" },
+  "resetPassword": { "traducao": "redefinir senha" },
+  "verifyEmail": { "traducao": "verificar e-mail" },
+  "resendVerificationEmail": { "traducao": "reenviar e-mail de verificação" },
+  "enableTwoFactorAuth": { "traducao": "habilitar autenticação de dois fatores" },
+  "disableTwoFactorAuth": { "traducao": "desabilitar autenticação de dois fatores" },
+  "createBackup": { "traducao": "criar backup" },
+  "restoreBackup": { "traducao": "restaurar backup" },
+  "clearCache": { "traducao": "limpar cache" },
+  "optimizeDatabase": { "traducao": "otimizar banco de dados" },
+  "monitorServer": { "traducao": "monitorar servidor" },
+  "restartServer": { "traducao": "reiniciar servidor" },
+  "deployApplication": { "traducao": "deploy da aplicação" },
+  "rollbackDeployment": { "traducao": "reverter deploy" },
+  "runMigration": { "traducao": "executar migração" },
+  "rollbackMigration": { "traducao": "reverter migração" },
+  "createTable": { "traducao": "criar tabela" },
+  "dropTable": { "traducao": "remover tabela" },
+  "alterTable": { "traducao": "alterar tabela" },
+  "insertRow": { "traducao": "inserir linha" },
+  "updateRow": { "traducao": "atualizar linha" },
+  "deleteRow": { "traducao": "deletar linha" },
+  "fetchRow": { "traducao": "buscar linha" },
+  "fetchAllRows": { "traducao": "buscar todas as linhas" },
+  "beginTransaction": { "traducao": "iniciar transação" },
+  "commitTransaction": { "traducao": "confirmar transação" },
+  "rollbackTransaction": { "traducao": "reverter transação" },
+  "createIndex": { "traducao": "criar índice" },
+  "dropIndex": { "traducao": "remover índice" },
+  "searchDatabase": { "traducao": "buscar no banco de dados" },
+  "filterDatabase": { "traducao": "filtrar banco de dados" },
+  "sortDatabase": { "traducao": "ordenar banco de dados" },
+  "connectSmtp": { "traducao": "conectar SMTP" },
+  "sendSmtpEmail": { "traducao": "enviar e-mail via SMTP" },
+  "receiveSmtpEmail": { "traducao": "receber e-mail via SMTP" },
+  "parseCsv": { "traducao": "analisar CSV" },
+  "exportCsv": { "traducao": "exportar CSV" },
+  "parseXml": { "traducao": "analisar XML" },
+  "exportXml": { "traducao": "exportar XML" },
+  "parseYaml": { "traducao": "analisar YAML" },
+  "exportYaml": { "traducao": "exportar YAML" },
+  "compressFile": { "traducao": "comprimir arquivo" },
+  "decompressFile": { "traducao": "descomprimir arquivo" },
+  "encryptFile": { "traducao": "criptografar arquivo" },
+  "decryptFile": { "traducao": "descriptografar arquivo" },
+  "uploadImage": { "traducao": "enviar imagem" },
+  "downloadImage": { "traducao": "baixar imagem" },
+  "resizeImage": { "traducao": "redimensionar imagem" },
+  "cropImage": { "traducao": "recortar imagem" },
+  "rotateImage": { "traducao": "rotacionar imagem" },
+  "previewImage": { "traducao": "visualizar imagem" },
+  "renderChart": { "traducao": "renderizar gráfico" },
+  "updateChartData": { "traducao": "atualizar dados do gráfico" },
+  "refreshDashboard": { "traducao": "atualizar dashboard" },
+  "toggleSidebar": { "traducao": "alternar barra lateral" },
+  "expandSection": { "traducao": "expandir seção" },
+  "collapseSection": { "traducao": "recolher seção" },
+  "activatePlugin": { "traducao": "ativar plugin" },
+  "deactivatePlugin": { "traducao": "desativar plugin" },
+  "installPlugin": { "traducao": "instalar plugin" },
+  "uninstallPlugin": { "traducao": "desinstalar plugin" },
+  "enableLogging": { "traducao": "habilitar logs" },
+  "disableLogging": { "traducao": "desabilitar logs" },
+  "viewLogs": { "traducao": "ver logs" },
+  "clearLogs": { "traducao": "limpar logs" },
+  "backupDatabase": { "traducao": "fazer backup do banco" },
+  "restoreDatabase": { "traducao": "restaurar banco" },
+  "startJob": { "traducao": "iniciar job" },
+  "stopJob": { "traducao": "parar job" },
+  "scheduleJob": { "traducao": "agendar job" },
+  "cancelJob": { "traducao": "cancelar job" },
+  "runJob": { "traducao": "executar job" },
+  "deployServer": { "traducao": "deploy do servidor" },
+  "rollbackServer": { "traducao": "reverter servidor" },
+  "monitorJob": { "traducao": "monitorar job" },
+  "checkStatus": { "traducao": "verificar status" },
+  "restartJob": { "traducao": "reiniciar job" },
+  "pauseJob": { "traducao": "pausar job" },
+  "resumeJob": { "traducao": "retomar job" },
+  "lockResource": { "traducao": "bloquear recurso" },
+  "unlockResource": { "traducao": "desbloquear recurso" },
+  "grantPermission": { "traducao": "conceder permissão" },
+  "revokePermission": { "traducao": "revogar permissão" },
+  "authenticateUser": { "traducao": "autenticar usuário" },
+  "authorizeUser": { "traducao": "autorizar usuário" },
+  "validateToken": { "traducao": "validar token" },
+  "refreshToken": { "traducao": "atualizar token" },
+  "invalidateToken": { "traducao": "invalidar token" },
+  "generateToken": { "traducao": "gerar token" },
+  "hashPassword": { "traducao": "gerar hash da senha" },
+  "comparePassword": { "traducao": "comparar senha" },
+  "lockAccount": { "traducao": "bloquear conta" },
+  "unlockAccount": { "traducao": "desbloquear conta" },
+  "suspendAccount": { "traducao": "suspender conta" },
+  "reactivateAccount": { "traducao": "reativar conta" },
+  "verifyIdentity": { "traducao": "verificar identidade" }
 }
